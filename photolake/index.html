@@ -3,16 +3,50 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PhotoLake · Free &amp; Pro</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f8fb;color:#152d45;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;word-break:keep-all;overflow-wrap:anywhere}main{max-width:730px;margin:auto;padding:0 16px 36px}header,nav,footer{display:flex;align-items:center;justify-content:space-between}header{padding:18px 0}strong{display:flex;align-items:center;gap:8px;font-size:19px;letter-spacing:-.65px}strong svg{width:33px;border-radius:9px}nav{background:#e6edf4;border-radius:24px;padding:3px}button{border:0;border-radius:24px;color:#455e76;background:transparent;cursor:pointer;line-height:1.3;font-family:inherit;font-size:13px;font-weight:600;padding:0 11px;min-height:34px}button[aria-pressed=true]{background:white;color:#145c97;box-shadow:0 1px 4px #17395721}
-article{background:linear-gradient(165deg,#dceffd,#b1dafa);position:relative;isolation:isolate;border-radius:22px;overflow:hidden;padding:26px 24px 112px}article svg{position:absolute;bottom:0;right:0;width:100%;height:125px;z-index:-1}h1{font-size:clamp(26px,5vw,36px);line-height:1.18;letter-spacing:-.048em;margin:0 0 12px}p{margin:0;font-size:15px;color:#314f69;max-width:490px;letter-spacing:-.02em}section{background:white;border:1px solid #dce6ef;border-radius:20px;margin-top:16px}table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:15px;letter-spacing:-.02em}th,td{padding:15px 5px;text-align:center;border-bottom:1px solid #e7eef4}th:first-child{text-align:left;padding-left:18px;width:46%}tbody th{font-weight:500}thead th{font-weight:700}td{color:#456078}tr>:last-child{background:#edf6ff;color:#095d9e;font-weight:650}thead th:last-child{border-radius:0 19px 0 0}tbody tr:last-child>*{border:0}tbody tr:last-child td:last-child{border-radius:0 0 19px 0}small{display:block;color:#587086;font-size:12px;font-weight:400;margin-top:3px}aside{padding:21px 5px}h2{font-size:17px;letter-spacing:-.035em;margin:0 0 7px}aside p{max-width:none;font-size:14px}footer{font-size:12px;border-top:1px solid #d5e2ed;color:#506881;padding:17px 5px} @media(max-width:480px){main{padding:0 12px 24px}article{padding:22px 18px 96px}article svg{height:100px}th,td{font-size:14px;padding:14px 4px}th:first-child{padding-left:12px;width:44%}button{padding:0 9px}strong{font-size:17px;gap:6px}strong svg{width:29px}}@media(max-width:355px){header{flex-wrap:wrap;gap:10px}button{padding:0 7px}td,th{font-size:13px}} :lang(ja){word-break:normal}
+*{box-sizing:border-box}
+body{margin:0;background:#f8f9f7;color:#162f39;font:16px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere}
+:lang(ja){word-break:normal}
+main{max-width:808px;margin:auto;padding:0 22px 30px}
+header,strong,nav,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{padding:22px 2px}strong{gap:9px;font-size:19px;letter-spacing:-.7px}strong svg{width:33px;border-radius:9px}
+button{border:0;background:none;color:#526468;cursor:pointer;font-family:inherit;font-size:13px;min-height:38px;padding:0 11px;border-radius:24px}
+button[aria-pressed=true]{background:#e0eceb;font-weight:700;color:#155962}button:hover{color:#006b72}
+article{position:relative;isolation:isolate;overflow:hidden;border-radius:24px;background:#eaf4f1;padding:36px 38px 107px}
+article>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}h1{font-size:clamp(36px,6vw,54px);letter-spacing:-.065em;line-height:1.08;margin:0;color:#123846}i{font:italic 1.05em Georgia,serif;letter-spacing:-.05em;color:#126563}
+p{margin:0;text-wrap:pretty}#intro{font-weight:500;margin-top:10px;color:#284e55;max-width:62%;font-size:17px;line-height:1.5;letter-spacing:-.035em}
+section{background:#fff;border:1px solid #dbe4e2;border-radius:20px;overflow:hidden;margin-top:20px;box-shadow:0 6px 22px #1e424408}
+table{border-spacing:0;width:100%;table-layout:fixed;font-size:15px;line-height:1.42;font-variant-numeric:tabular-nums}th,td{padding:15px 6px;text-align:center}th:first-child{text-align:left;width:46%;padding-left:24px}tbody th{font-weight:550;position:relative}tbody th:first-child{padding-left:58px}tbody th svg{position:absolute;left:24px;top:50%;transform:translateY(-50%);width:20px;color:#47757c}small{display:block;color:#68797c;font-size:12px;font-weight:400;margin-top:3px}
+thead th{padding-block:17px;background:#f0f4f3;font-size:14px}thead th:last-child{background:#14595f;color:white;font-size:17px;letter-spacing:-.02em}thead span{color:#ffe6ae;font-size:16px;margin-right:5px}
+tbody tr+tr>*{border-top:1px solid #e9eeee}td{color:#53676f}td:last-child{background:#edf7f4;color:#095757;font-weight:650}tbody tr+tr td:last-child{border-color:#ddece8}tbody tr:hover>:not(:last-child){background:#fafbf9}
+.extra{padding:24px 6px;color:#465f65;font-size:14px;line-height:1.75}.extra b{color:#14595f;display:block;font-size:16px;margin-bottom:5px}details{padding:17px 6px;border-block:1px solid #dce4e1}summary{cursor:pointer;list-style:none;font-weight:600;font-size:15px}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;font:20px/1 Arial;color:#376369}details[open] summary:after{content:'−'}details p{font-size:14px;color:#465f65;padding-top:8px}
+footer{font-size:12px;color:#647678;padding:20px 6px}
+@media(max-width:580px){main{padding:0 13px 14px}header{padding:15px 1px}strong{font-size:17px;gap:7px}strong svg{width:29px}button{padding:0 9px}article{padding:23px 20px 98px;border-radius:19px}#intro{font-size:14px;margin-top:7px;max-width:74%}section{margin-top:13px;border-radius:16px}th,td,thead th{font-size:14px;padding:14px 3px}th:first-child{width:45%;padding-left:13px}tbody th:first-child{padding-left:36px}tbody th svg{left:11px;width:17px}small{font-size:11px}thead th:last-child{font-size:15px}.extra{padding:20px 4px}}
+@media(max-width:390px){th,td{font-size:13px}tbody th:first-child{padding-left:11px}tbody th svg{display:none}button{padding:0 7px}header{flex-wrap:wrap}#intro{max-width:80%}}
 </style></head>
 <body><main><header><strong><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#56a4da"/><path d="M30 14v18L9 31 8 8l17 1M30 4v10M25 9h10M27 6l6 6m0-6-6 6" fill="none" stroke="white" stroke-linecap="round"/></svg>PhotoLake</strong>
 <nav aria-label="Language"><button lang="ko">한국어</button><button lang="en">EN</button><button lang="ja">日本語</button></nav></header>
-<article><h1>PhotoLake Pro</h1><p id="intro"></p>
-<svg viewBox="0 0 680 145" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#8ac6e8"/><stop offset="1" stop-color="#458fc6"/></linearGradient></defs>
-<svg x="440" y="6" width="116" height="70" viewBox="0 0 70 70"><circle cx="35" cy="35" r="31" fill="#fff6ce"/></svg><path fill="#91bfde" d="M0 52L85 13 177 54 245 32 316 59 404 39 504 67 622 23 680 49V83H0"/><path fill="#609dc8" d="M0 24Q72 36 116 59L181 49 324 77H0M680 15L594 49 552 48 469 76H680"/><path fill="url(#water)" d="M0 74H680V145H0z"/><path fill="#246697" d="M0 51L150 74 237 80 0 87M680 44L614 67 535 77 680 86"/><path stroke="#fff7df" stroke-linecap="round" stroke-width="2" d="M461 80h66m-47 6h32m-45 7h27m0 9h20m-37 11h15m7 14h9"/><path stroke="#b0dff8" stroke-linecap="round" d="M65 100h81m33 21h47m22-32h107m230 15h63m-359 30h66"/><path fill="#fdfbf0" d="M336 100l22-34v34zm25-24 13 24h-13zm-28 27h45l-7 6h-31z"/></svg></article>
-<section><table><thead><tr><th scope="col" id="feature"></th><th scope="col" id="free"></th><th scope="col">Pro</th></tr></thead><tbody></tbody></table></section>
-<aside><h2></h2><p></p></aside><footer><span>PhotoLake 1.0.5</span><span>rocketmilkbox</span></footer></main>
+<article><h1>PhotoLake <i>Pro</i></h1><p id="intro"></p>
+<svg aria-hidden="true" viewBox="0 0 800 260" preserveAspectRatio="none">
+<defs>
+<linearGradient id="sky" x2=".9" y2=".4"><stop stop-color="#e2f0f1"/><stop offset=".65" stop-color="#f6f4e8"/><stop offset="1" stop-color="#ffdfbd"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#c2ded9"/><stop offset="1" stop-color="#468e99"/></linearGradient>
+<linearGradient id="glow" x2="0" y2="1"><stop stop-color="#fff0c6"/><stop offset="1" stop-color="#ffe8bb" stop-opacity="0"/></linearGradient>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="pine" d="M0 0l-3 9 1-1-3 6 2-1-4 8 6-1v3h2v-3l6 1-4-8 2 1-3-6 1 1z"/>
+<g id="shore"><path fill="#adc9c6" d="M0 170Q77 148 162 160T320 145Q356 145 402 153L488 126Q512 110 540 119L577 103 600 113 644 98 689 114 800 65V187H0Z"/>
+<path fill="#78a6a7" d="M190 181Q314 142 358 160T463 150Q497 129 550 144T650 128L800 96V188Z"/>
+<path fill="#477f86" d="M800 87L768 96Q749 93 720 118T646 148L596 169 491 184H800Z"/>
+<path fill="#26606a" d="M0 142Q65 144 126 161T271 179L365 189H0ZM800 133Q753 143 723 160L676 170 600 189H800Z"/>
+<g fill="#1c555c" id="woods"></g></g></defs>
+<path fill="url(#sky)" d="M0 0h800v260H0Z"/><svg x="557" y="43" width="138" height="70" viewBox="0 0 70 70"><circle cx="35" cy="35" r="34" fill="#fffce7"/></svg>
+<path d="M482 83q8-2 13 5 1-7 11-9m7-15q6 0 9 4 2-5 8-6m-71 33q5 0 7 3 2-5 7-5" fill="none" stroke="#427178" stroke-width="1.6" stroke-linecap="round"/>
+<use href="#shore"/><path fill="url(#lake)" d="M0 186h800v74H0Z"/><use href="#shore" transform="translate(0 372) scale(1 -1)" opacity=".36"/>
+<path fill="url(#glow)" d="M601 186h43l55 74H530Z"/><path stroke="#fff4d9" opacity=".8" d="M569 190h83m-55 4h42m-59 4h35m8 6h40m-72 6h50m-71 8h43m5 9h29m-73 12h41M315 194h126m-191 18h84m186 20h22M50 233h150m478-17h94"/>
+<g transform="translate(473 204)"><path d="M-30 0H30L20 6H-20Z" fill="#173e48"/><path d="M0-41v39h-26Z" fill="#fff9e8"/><path d="M3-33L22-2H3Z" fill="#df7449"/><path d="M-19 9H19L0 32Z" fill="#245660" opacity=".25"/></g>
+<path filter="url(#paper)" opacity=".105" d="M0 0h800v260H0z"/></svg></article>
+<section><table><thead><tr><th scope="col" id="feature"></th><th scope="col" id="free"></th><th scope="col"><span aria-hidden="true">✦</span>Pro</th></tr></thead><tbody></tbody></table></section>
+<div class="extra"><b></b><p></p></div><details><summary></summary><p></p></details><footer><span>PhotoLake 1.0.5</span><span>rocketmilkbox</span></footer></main>
 <script>
 // 각 줄은 한국어 | 영어 | 일본어 순서입니다. 숫자는 세 언어에 공통으로 적용됩니다.
 const unlimited='무제한|Unlimited|無制限', allDates='전체 기간|All dates|全期間', recent='최근 3년|Last 3 years|直近3年', yes='가능|Included|利用可', no='미지원|Not included|対象外';
@@ -21,34 +55,54 @@ const count=n=>n+'개|'+n+'|'+n+'件';
 const rows=[
  ['서랍|Drawers|引き出し',count(5),unlimited,'비밀 서랍·그룹 포함|Includes secret drawers and groups|非公開の引き出し・グループを含む'],
  ['사진 메모|Photo notes|写真メモ',count(50),unlimited],
- ['다이어리|Diary entries|日記',count(50),unlimited,'책갈피 메모 포함|Includes bookmark notes|ブックマークのメモを含む'],
- ['책갈피|Bookmarks|ブックマーク',count(30),unlimited],
+ ['다이어리|Diary entries|日記',count(50),unlimited,'북마크 메모 포함|Includes bookmark notes|ブックマークのメモを含む'],
+ ['북마크 · 빈 사진 만들기|Bookmarks · Blank photos|ブックマーク・空白の写真','30개 · 20장|30 · 20|30件・20枚',unlimited],
  ['기기 간 실시간 동기화|Live sync across devices|デバイス間のリアルタイム同期',no,yes],
  ['지도에서 사진 열기|Open photos on the map|地図で写真を開く',recent,allDates],
  ['갤러리에서 날짜 열기|Open a day from Gallery|ギャラリーから日付を開く',recent,allDates],
  ['용량 줄이기|Reduce file size|容量を減らす','한 번에 1개|One at a time|1件ずつ','여러 개씩|In batches|一括処理'],
- ['태그 필터|Tag filters|タグで絞り込み','1개씩|One tag|1つずつ','여러 개 선택|Multiple tags|複数選択'],
- ['빈 사진 만들기|Create blank photos|空白の写真を作成','20장|20|20枚',unlimited],
- ['촬영일·위치 수정|Edit capture date and location|撮影日・位置情報の変更',no,yes],
- ['직접 고른 커버가 있는 날만 보기|Show only days with a cover you chose|自分で表紙を選んだ日だけを表示',no,yes],
- ['아이보리 테마|Ivory theme|アイボリーテーマ',no,yes]
+ ['태그 필터|Tag filters|タグで絞り込み','1개씩|One tag|1つずつ','다중선택|Multiple tags|複数選択']
 ];
 const langs=['ko','en','ja'];
 const find=s=>document.querySelector(s);
+
+// 호숫가 나무
+for(let n=0;n<92;n++){
+ const x=n<52?n*3:800-(n-52)*3, d=n<52?x:800-x;
+ const h=(n<52?38:68)*Math.max(.12,1-d/150)*(.32+.68*Math.sin(n*71)**2);
+ const tree=document.createElementNS('http://www.w3.org/2000/svg','use');
+ tree.setAttribute('href','#pine');tree.setAttribute('transform','translate('+x+' '+((n<52?154:144)+d*.24-h)+') scale('+h/23+')');find('#woods').append(tree);
+}
+const icons=[
+ "M3 12l3-8h12l3 8v8H3z M3 12h5l2 3h4l2-3h5M8 8h8",
+ "M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9M10 14l1-4 8-8 3 3-8 8z",
+ "M6 3h13v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-2 16q0-2 2-2h13M8 3v14M11 7h5",
+ "M5 4q0-1 1-1h12q1 0 1 1v17l-7-5-7 5z",
+ "M3 11a9 9 0 0 1 16-5l2 3m0-6v6h-6M21 13a9 9 0 0 1-16 5l-2-3m0 6v-6h6",
+ "M19 10q0 5-7 12-7-7-7-12a7 7 0 1 1 14 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0",
+ "M3 5h18v16H3zM3 10h18M8 3v4m8-4v4M8 15h2m4 0h2",
+ "M3 3l7 7m0-6v6H4m17 11-7-7m0 6v-6h6M21 3l-4 4M3 21l4-4",
+ "M3 3h9l10 10-9 9L3 12zM9 8a1 1 0 1 1-2 0 1 1 0 1 1 2 0"
+];
 function render(lang){
  const i=langs.indexOf(lang), t=s=>s.split('|')[i];
  document.documentElement.lang=lang;
  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.lang===lang)));
- find('#intro').textContent=t('업무 사진과 일상 사진을 원하는 만큼 서랍에 나눠 담고, 오래전 여행 사진도 지도에서 다시 만나보세요.|Create as many drawers as you need for work and everyday life. Revisit past trips on the map, no matter how long ago you took the photos.|仕事と日常の写真を好きなだけ引き出しに分けて、昔の旅の写真も地図から見返せます。');
+ find('#intro').textContent=t('흩어진 사진들이 제자리를 찾는 순간|Every photo finds its place.|散らばった写真が、それぞれの場所に。');
  find('#feature').textContent=t('기능 비교|Features|機能比較'); find('#free').textContent=t('무료|Free|無料');
  const body=find('tbody');body.replaceChildren();
  for(const [name,free,pro,detail] of rows){
   const tr=body.insertRow(), h=document.createElement('th');h.scope='row';h.textContent=t(name);tr.append(h);
+  const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('aria-hidden','true');
+  icon.innerHTML='<path d="'+icons[tr.sectionRowIndex]+'" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>';h.prepend(icon);
   if(detail){const note=document.createElement('small');note.textContent=t(detail);h.append(note)}
   tr.insertCell().textContent=t(free);tr.insertCell().textContent=t(pro);
  }
- find('h2').textContent=t('이미 Pro를 구매하셨나요?|Already purchased Pro?|すでにProを購入しましたか？');
- find('aside p').textContent=t('기존 서랍과 기록은 그대로 사용할 수 있어요. 서랍을 더 만들거나, 지도에서 3년 전보다 오래된 사진을 열어보세요. 구매 후에도 무료로 표시된다면 앱 설정에서 ‘구매 복원’을 눌러주세요.|Your drawers and entries stay in place. Try adding more drawers or opening photos older than three years on the map. If the app still shows Free, tap Restore Purchases in Settings.|これまでの引き出しや記録はそのまま使えます。引き出しを追加したり、3年より前の写真を地図で開いたりしてみてください。購入後も無料と表示される場合は、アプリの設定で購入を復元してください。');
+ find('.extra b').textContent=t('Pro에서 더 할 수 있는 일|More with Pro|Proでできること');
+ find('.extra p').textContent=t('사진의 촬영일과 위치를 수정하고, 직접 고른 커버가 있는 날만 모아볼 수 있어요. 따뜻한 아이보리 테마도 선택할 수 있어요.|Edit when and where a photo was taken, show only days with a cover you picked, or switch to the warm Ivory theme.|写真の撮影日や位置情報を編集したり、自分で表紙を選んだ日だけを表示したりできます。温かみのあるアイボリーテーマも選べます。');
+ find('summary').textContent=t('구매했는데 무료로 표시되나요?|Still seeing Free after purchasing Pro?|購入後も無料と表示されますか？');
+ find('details p').textContent=t('PhotoLake 설정에서 ‘구매 복원’을 눌러주세요.|In PhotoLake settings, tap Restore Purchases.|PhotoLakeの設定から購入を復元してください。');
 }
 const requested=new URLSearchParams(location.search).get('lang');
 const device=navigator.language.slice(0,2);
