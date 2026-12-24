@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhotoLake · Free &amp; Pro</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f8fb;color:#152d45;font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;word-break:keep-all;overflow-wrap:anywhere}main{max-width:730px;margin:auto;padding:0 16px 36px}header,nav,footer{display:flex;align-items:center;justify-content:space-between}header{padding:18px 0}strong{display:flex;align-items:center;gap:8px;font-size:19px;letter-spacing:-.65px}strong svg{width:33px;border-radius:9px}nav{background:#e6edf4;border-radius:24px;padding:3px}button{border:0;border-radius:24px;color:#455e76;background:transparent;cursor:pointer;line-height:1.3;font-family:inherit;font-size:13px;font-weight:600;padding:0 11px;min-height:34px}button[aria-pressed=true]{background:white;color:#145c97;box-shadow:0 1px 4px #17395721}
+article{background:linear-gradient(165deg,#dceffd,#b1dafa);position:relative;isolation:isolate;border-radius:22px;overflow:hidden;padding:26px 24px 112px}article svg{position:absolute;bottom:0;right:0;width:100%;height:125px;z-index:-1}h1{font-size:clamp(26px,5vw,36px);line-height:1.18;letter-spacing:-.048em;margin:0 0 12px}p{margin:0;font-size:15px;color:#314f69;max-width:490px;letter-spacing:-.02em}section{background:white;border:1px solid #dce6ef;border-radius:20px;margin-top:16px}table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:15px;letter-spacing:-.02em}th,td{padding:15px 5px;text-align:center;border-bottom:1px solid #e7eef4}th:first-child{text-align:left;padding-left:18px;width:46%}tbody th{font-weight:500}thead th{font-weight:700}td{color:#456078}tr>:last-child{background:#edf6ff;color:#095d9e;font-weight:650}thead th:last-child{border-radius:0 19px 0 0}tbody tr:last-child>*{border:0}tbody tr:last-child td:last-child{border-radius:0 0 19px 0}small{display:block;color:#587086;font-size:12px;font-weight:400;margin-top:3px}aside{padding:21px 5px}h2{font-size:17px;letter-spacing:-.035em;margin:0 0 7px}aside p{max-width:none;font-size:14px}footer{font-size:12px;border-top:1px solid #d5e2ed;color:#506881;padding:17px 5px} @media(max-width:480px){main{padding:0 12px 24px}article{padding:22px 18px 96px}article svg{height:100px}th,td{font-size:14px;padding:14px 4px}th:first-child{padding-left:12px;width:44%}button{padding:0 9px}strong{font-size:17px;gap:6px}strong svg{width:29px}}@media(max-width:355px){header{flex-wrap:wrap;gap:10px}button{padding:0 7px}td,th{font-size:13px}} :lang(ja){word-break:normal}
+</style></head>
+<body><main><header><strong><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#56a4da"/><path d="M30 14v18L9 31 8 8l17 1M30 4v10M25 9h10M27 6l6 6m0-6-6 6" fill="none" stroke="white" stroke-linecap="round"/></svg>PhotoLake</strong>
+<nav aria-label="Language"><button lang="ko">한국어</button><button lang="en">EN</button><button lang="ja">日本語</button></nav></header>
+<article><h1>PhotoLake Pro</h1><p id="intro"></p>
+<svg viewBox="0 0 680 145" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#8ac6e8"/><stop offset="1" stop-color="#458fc6"/></linearGradient></defs>
+<svg x="440" y="6" width="116" height="70" viewBox="0 0 70 70"><circle cx="35" cy="35" r="31" fill="#fff6ce"/></svg><path fill="#91bfde" d="M0 52L85 13 177 54 245 32 316 59 404 39 504 67 622 23 680 49V83H0"/><path fill="#609dc8" d="M0 24Q72 36 116 59L181 49 324 77H0M680 15L594 49 552 48 469 76H680"/><path fill="url(#water)" d="M0 74H680V145H0z"/><path fill="#246697" d="M0 51L150 74 237 80 0 87M680 44L614 67 535 77 680 86"/><path stroke="#fff7df" stroke-linecap="round" stroke-width="2" d="M461 80h66m-47 6h32m-45 7h27m0 9h20m-37 11h15m7 14h9"/><path stroke="#b0dff8" stroke-linecap="round" d="M65 100h81m33 21h47m22-32h107m230 15h63m-359 30h66"/><path fill="#fdfbf0" d="M336 100l22-34v34zm25-24 13 24h-13zm-28 27h45l-7 6h-31z"/></svg></article>
+<section><table><thead><tr><th scope="col" id="feature"></th><th scope="col" id="free"></th><th scope="col">Pro</th></tr></thead><tbody></tbody></table></section>
+<aside><h2></h2><p></p></aside><footer><span>PhotoLake 1.0.5</span><span>rocketmilkbox</span></footer></main>
+<script>
+// 각 줄은 한국어 | 영어 | 일본어 순서입니다. 숫자는 세 언어에 공통으로 적용됩니다.
+const unlimited='무제한|Unlimited|無制限', allDates='전체 기간|All dates|全期間', recent='최근 3년|Last 3 years|直近3年', yes='가능|Included|利用可', no='미지원|Not included|対象外';
+const count=n=>n+'개|'+n+'|'+n+'件';
+// 기능, 무료, Pro, 보충 설명
+const rows=[
+ ['서랍|Drawers|引き出し',count(5),unlimited,'비밀 서랍·그룹 포함|Includes secret drawers and groups|非公開の引き出し・グループを含む'],
+ ['사진 메모|Photo notes|写真メモ',count(50),unlimited],
+ ['다이어리|Diary entries|日記',count(50),unlimited,'책갈피 메모 포함|Includes bookmark notes|ブックマークのメモを含む'],
+ ['책갈피|Bookmarks|ブックマーク',count(30),unlimited],
+ ['기기 간 실시간 동기화|Live sync across devices|デバイス間のリアルタイム同期',no,yes],
+ ['지도에서 사진 열기|Open photos on the map|地図で写真を開く',recent,allDates],
+ ['갤러리에서 날짜 열기|Open a day from Gallery|ギャラリーから日付を開く',recent,allDates],
+ ['용량 줄이기|Reduce file size|容量を減らす','한 번에 1개|One at a time|1件ずつ','여러 개씩|In batches|一括処理'],
+ ['태그 필터|Tag filters|タグで絞り込み','1개씩|One tag|1つずつ','여러 개 선택|Multiple tags|複数選択'],
+ ['빈 사진 만들기|Create blank photos|空白の写真を作成','20장|20|20枚',unlimited],
+ ['촬영일·위치 수정|Edit capture date and location|撮影日・位置情報の変更',no,yes],
+ ['직접 고른 커버가 있는 날만 보기|Show only days with a cover you chose|自分で表紙を選んだ日だけを表示',no,yes],
+ ['아이보리 테마|Ivory theme|アイボリーテーマ',no,yes]
+];
+const langs=['ko','en','ja'];
+const find=s=>document.querySelector(s);
+function render(lang){
+ const i=langs.indexOf(lang), t=s=>s.split('|')[i];
+ document.documentElement.lang=lang;
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.lang===lang)));
+ find('#intro').textContent=t('업무 사진과 일상 사진을 원하는 만큼 서랍에 나눠 담고, 오래전 여행 사진도 지도에서 다시 만나보세요.|Create as many drawers as you need for work and everyday life. Revisit past trips on the map, no matter how long ago you took the photos.|仕事と日常の写真を好きなだけ引き出しに分けて、昔の旅の写真も地図から見返せます。');
+ find('#feature').textContent=t('기능 비교|Features|機能比較'); find('#free').textContent=t('무료|Free|無料');
+ const body=find('tbody');body.replaceChildren();
+ for(const [name,free,pro,detail] of rows){
+  const tr=body.insertRow(), h=document.createElement('th');h.scope='row';h.textContent=t(name);tr.append(h);
+  if(detail){const note=document.createElement('small');note.textContent=t(detail);h.append(note)}
+  tr.insertCell().textContent=t(free);tr.insertCell().textContent=t(pro);
+ }
+ find('h2').textContent=t('이미 Pro를 구매하셨나요?|Already purchased Pro?|すでにProを購入しましたか？');
+ find('aside p').textContent=t('기존 서랍과 기록은 그대로 사용할 수 있어요. 서랍을 더 만들거나, 지도에서 3년 전보다 오래된 사진을 열어보세요. 구매 후에도 무료로 표시된다면 앱 설정에서 ‘구매 복원’을 눌러주세요.|Your drawers and entries stay in place. Try adding more drawers or opening photos older than three years on the map. If the app still shows Free, tap Restore Purchases in Settings.|これまでの引き出しや記録はそのまま使えます。引き出しを追加したり、3年より前の写真を地図で開いたりしてみてください。購入後も無料と表示される場合は、アプリの設定で購入を復元してください。');
+}
+const requested=new URLSearchParams(location.search).get('lang');
+const device=navigator.language.slice(0,2);
+render(langs.includes(requested)?requested:langs.includes(device)?device:'en');
+for(const button of document.querySelectorAll('button'))button.onclick=()=>{render(button.lang);history.replaceState(null,'','?lang='+button.lang)};
+</script></body></html>
